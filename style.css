@@ -1,0 +1,29 @@
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        height: 100vh;
+        background-color: rgb(250, 249, 218);
+    }
+      form{
+        background-color: rgb(196, 189, 161);
+        padding: 100px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgb(136, 101, 56);
+      }
+      div{
+        text-align: center;
+        margin-bottom: 15px;
+      }
+      label{
+        display: block;
+        margin-bottom: 5px
+      }
+      input{
+        width: 100%;
+        padding: 8px;
+        box-sizing: border-box;
+      }
+
+    
