@@ -1,4 +1,4 @@
 const botaoPremio = document.querySelector('#premio');
     botaoPremio.addEventListener('click', () => {
-       alert('Você resgatou o seu prêmio!');
+       alert('Fomulário cadastrado com sucesso');
     }, {once: true});
